@@ -1,0 +1,25 @@
+server:
+  port: 8080
+
+spring:
+  application:
+    name: sql-injection-protection
+
+sql:
+  protection:
+    enabled: true
+    whitelist:
+      - /api/public/**
+      - /actuator/**
+      - /error
+    masking:
+      enabled: true
+      table-columns:
+        users:
+          - id
+          - username
+          - email
+        user_profiles:
+          - id
+          - user_id
+          - nickname

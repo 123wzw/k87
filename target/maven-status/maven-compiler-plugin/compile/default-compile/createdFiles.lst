@@ -1,0 +1,8 @@
+com\example\sql\filter\MutableParameterFilter.class
+com\example\sql\interceptor\SqlInjectionInterceptor.class
+com\example\sql\config\WebMvcConfig.class
+com\example\sql\SqlInjectionProtectionApplication.class
+com\example\sql\config\DataMaskingProperties.class
+com\example\sql\controller\TestController.class
+com\example\sql\config\WhitelistProperties.class
+com\example\sql\interceptor\MutableParameterRequestWrapper.class
